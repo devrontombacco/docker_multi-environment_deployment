@@ -1,0 +1,12 @@
+{
+  "name": "docker-multienv-deploy",
+  "version": "1.0.0",
+  "description": "Multi-environment containerized app",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
